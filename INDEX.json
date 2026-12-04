@@ -1,0 +1,226 @@
+[
+ {
+  "bundle": "bar1-sesoi-asymmetry-2026-11-30",
+  "seal": "OMEGA-000001065",
+  "file": "files/bar1-sesoi-asymmetry-2026-11-30/BAR1_ROWS.json",
+  "sha256": "db6c994ec3c317e9fab27eb3628cb42e06b51860c1c42d38d9501de0ee053023",
+  "bytes": 266216
+ },
+ {
+  "bundle": "csp-confirm-to-decide-contrast-2026-11-30",
+  "seal": "OMEGA-000001056",
+  "file": "files/csp-confirm-to-decide-contrast-2026-11-30/CSP_ROWS.json",
+  "sha256": "a1c6b3998cc5aed7c03a7b9692382400bc94906a9e4f32b9586b3912d117a84e",
+  "bytes": 414378
+ },
+ {
+  "bundle": "csp2-protocol-replication-2026-11-30",
+  "seal": "OMEGA-000001063",
+  "file": "files/csp2-protocol-replication-2026-11-30/CSP2_ROWS.json",
+  "sha256": "e0c0a4e26414439efd95da3514a45727a35a7fc62860af7b18a23bef326f9839",
+  "bytes": 578503
+ },
+ {
+  "bundle": "csp3-sesoi-boundary-2026-11-30",
+  "seal": "OMEGA-000001072",
+  "file": "files/csp3-sesoi-boundary-2026-11-30/CSP3_ROWS.json",
+  "sha256": "b9ffc4d912c784a7c12ddb4b9fa6474349e6191aa6388dd17a9a2ab219caabba",
+  "bytes": 288811
+ },
+ {
+  "bundle": "csp3-sesoi-boundary-2026-11-30",
+  "seal": "OMEGA-000001072",
+  "file": "files/csp3-sesoi-boundary-2026-11-30/CSP3_ROWS.v1.json",
+  "sha256": "5d6633da119746e7996827e91a2a03b6c99a6ad2371e06fe78bbedac4645c877",
+  "bytes": 288811
+ },
+ {
+  "bundle": "ctd-confirm-to-decide-2026-11-30",
+  "seal": "OMEGA-000001035",
+  "file": "files/ctd-confirm-to-decide-2026-11-30/CTD_ROWS.json",
+  "sha256": "cda263beace4f05ca10657bf3576a8adf29b7aac605b79698927dcd2176a9504",
+  "bytes": 965261
+ },
+ {
+  "bundle": "dg7-decision-grade-2026-11-30",
+  "seal": "OMEGA-000001029",
+  "file": "files/dg7-decision-grade-2026-11-30/DG7_ROWS.json",
+  "sha256": "a18b687250d467cfbb5f70e1c73b397e68d81bcb864bbcd953a2fa040f81f7c1",
+  "bytes": 1676905
+ },
+ {
+  "bundle": "pps-poisoned-pilot-2026-11-30",
+  "seal": "OMEGA-000001253",
+  "file": "files/pps-poisoned-pilot-2026-11-30/PPS_ROWS.json",
+  "sha256": "2c564e6b6177f531481f3ce1036cc001070978b7ec29cd9a5293228195c32bf4",
+  "bytes": 217003
+ },
+ {
+  "bundle": "pps-poisoned-pilot-2026-11-30",
+  "seal": "OMEGA-000001253",
+  "file": "files/pps-poisoned-pilot-2026-11-30/PPS_ROWS.v1.json",
+  "sha256": "09a452f1e84cb0ed9ff8ac7ffc3d303c08ea728fa636eb924bdcd9f599349828",
+  "bytes": 217008
+ },
+ {
+  "bundle": "pwr-block-budget-2026-11-30",
+  "seal": "OMEGA-000001069",
+  "file": "files/pwr-block-budget-2026-11-30/PWR_ROWS.json",
+  "sha256": "ac9ffe1d3e0cbb03a095388b0415d52681f8ab43508a68cd4a1d0b9a0f9fe7ab",
+  "bytes": 16538
+ },
+ {
+  "bundle": "rsd-rsi-decidability-2026-11-30",
+  "seal": "OMEGA-000000995",
+  "file": "files/rsd-rsi-decidability-2026-11-30/RSD_ROWS.json",
+  "sha256": "4dd5543ae58e10811e91d95e1942f949ddc6a447842fe2fffb41d48011d2c0c7",
+  "bytes": 106285
+ },
+ {
+  "bundle": "sia-1-adaptive-allocation-2026-11-30",
+  "seal": "OMEGA-000001001",
+  "file": "files/sia-1-adaptive-allocation-2026-11-30/SIA_ROWS.json",
+  "sha256": "5423de9b2dbc163c7e9dbd2e387dc14343b6ab5fb69f94b8321d323f5e6fc2d2",
+  "bytes": 1774860
+ },
+ {
+  "bundle": "sia-cr-certify-retire-2026-11-30",
+  "seal": "OMEGA-000001251",
+  "file": "files/sia-cr-certify-retire-2026-11-30/SIACR_ROWS.json",
+  "sha256": "b177fb81e6c7a5734cd97f59c3f2f0e28b62f96211e289076b0dfec85e063fff",
+  "bytes": 2419831
+ },
+ {
+  "bundle": "sia10c-segmented-factor-2026-11-30",
+  "seal": "OMEGA-000001070",
+  "file": "files/sia10c-segmented-factor-2026-11-30/SIA10C_ROWS.json",
+  "sha256": "d37ba152636f3a7283f30e50e84d72c8cf04220cf8210dd8606b05b5ff7677e5",
+  "bytes": 905540
+ },
+ {
+  "bundle": "sia11r-real-cladder-2026-11-30",
+  "seal": "OMEGA-000001077",
+  "file": "files/sia11r-real-cladder-2026-11-30/SIA11R_ROWS.json",
+  "sha256": "46cb73dbfa7000aa7be4e31101af0dd396808bfcc7824e0dc51b57f9dbeb4321",
+  "bytes": 220358
+ },
+ {
+  "bundle": "sia12m-pilot-audit-2026-11-30",
+  "seal": "OMEGA-000001183",
+  "file": "files/sia12m-pilot-audit-2026-11-30/SIA12M_ROWS.json",
+  "sha256": "10693f2a56b725eb705062c3c74d8af57f77afa09e4bcec4c603c7b0d065bf95",
+  "bytes": 9307
+ },
+ {
+  "bundle": "sia13r-cv-shrinkage-2026-11-30",
+  "seal": "OMEGA-000001248",
+  "file": "files/sia13r-cv-shrinkage-2026-11-30/SIA13R_ROWS.json",
+  "sha256": "cc88a1be6a554d78735820c1ad96662ba6a182b2190f052164b1725adf2f4444",
+  "bytes": 382773
+ },
+ {
+  "bundle": "sia17s-streaming-discovery-2026-11-30",
+  "seal": "OMEGA-000001249",
+  "file": "files/sia17s-streaming-discovery-2026-11-30/SIA17S_ROWS.json",
+  "sha256": "b3eb250c2951914469c4c0719a82eea898e72284719edecf3bf3b36ded787a11",
+  "bytes": 153562
+ },
+ {
+  "bundle": "sia18c-cost-aware-streaming-2026-11-30",
+  "seal": "OMEGA-000001250",
+  "file": "files/sia18c-cost-aware-streaming-2026-11-30/SIA18C_ROWS.json",
+  "sha256": "3fbd3c0c45c3710beec2d51240fc11046ae3f0974a5e2b9d892bd43cc13d0772",
+  "bytes": 302585
+ },
+ {
+  "bundle": "sia19v-mutation-audit-2026-11-30",
+  "seal": "OMEGA-000001255",
+  "file": "files/sia19v-mutation-audit-2026-11-30/SIA19V_ROWS.json",
+  "sha256": "1c93bcfcc5ce2fe58b36581357d29a42ecbb534812f556f39307ed1f971dd810",
+  "bytes": 38127
+ },
+ {
+  "bundle": "sia2-sparse-discovery-2026-11-30",
+  "seal": "OMEGA-000001004",
+  "file": "files/sia2-sparse-discovery-2026-11-30/SIA2_ROWS.json",
+  "sha256": "89422b85e1e791bcfef60fe8df9a41b552ec45465ee34425487192cb9ca2b09a",
+  "bytes": 589114
+ },
+ {
+  "bundle": "sia21a-alias-gate-2026-11-30",
+  "seal": "OMEGA-000001312",
+  "file": "files/sia21a-alias-gate-2026-11-30/SIA21A_ROWS.json",
+  "sha256": "3d3107fce18538af1523716ccdc0ca5ea4184fba9d9abc6c48304264977b6eea",
+  "bytes": 4420
+ },
+ {
+  "bundle": "sia3-discovery-cost-2026-11-30",
+  "seal": "OMEGA-000001009",
+  "file": "files/sia3-discovery-cost-2026-11-30/SIA3_ROWS.json",
+  "sha256": "ad5240f0ab891a813dd7ad1188f2b1a124d0e5f25c4fbc3300b017806ceddccc",
+  "bytes": 966342
+ },
+ {
+  "bundle": "sia4-regime-transfer-2026-11-30",
+  "seal": "OMEGA-000001016",
+  "file": "files/sia4-regime-transfer-2026-11-30/SIA4_ROWS.json",
+  "sha256": "dc4cdc37a425d9870642b4c03e769d6f900cd6fa02aac05291ba9aa81e6a31fa",
+  "bytes": 933551
+ },
+ {
+  "bundle": "sia5-adaptive-discovery-2026-11-30",
+  "seal": "OMEGA-000001025",
+  "file": "files/sia5-adaptive-discovery-2026-11-30/SIA5_ROWS.json",
+  "sha256": "63ef81d99f264b08fdad322772fc774c8f6a6caf977cfa8a17766022aadd1b23",
+  "bytes": 2293769
+ },
+ {
+  "bundle": "sia6-heterogeneous-loading-2026-11-30",
+  "seal": "OMEGA-000001026",
+  "file": "files/sia6-heterogeneous-loading-2026-11-30/SIA6_ROWS.json",
+  "sha256": "a3c3f5587153d87906a3535af6d902e959166e53efd1d2145085ebf0a2662b1b",
+  "bytes": 2070546
+ },
+ {
+  "bundle": "sia7-covariate-meta-2026-11-30",
+  "seal": "OMEGA-000001028",
+  "file": "files/sia7-covariate-meta-2026-11-30/SIA7_ROWS.json",
+  "sha256": "1729236668ea522becb214194f3fa4c1d40b8f4aaea2858f95cb93c6101695a2",
+  "bytes": 3290371
+ },
+ {
+  "bundle": "sia7c-contrast-shock-2026-11-30",
+  "seal": "OMEGA-000001032",
+  "file": "files/sia7c-contrast-shock-2026-11-30/SIA7C_ROWS.json",
+  "sha256": "c5211f878d75e7904697b64eca065051e7e9d366f6d686bc6925ca8af24462e2",
+  "bytes": 2444817
+ },
+ {
+  "bundle": "sia7f-multifactor-2026-11-30",
+  "seal": "OMEGA-000001030",
+  "file": "files/sia7f-multifactor-2026-11-30/SIA7F_ROWS.json",
+  "sha256": "701c8c4109819614ecf0fa9e730ba0dd5f356c45550fb6e8f6700527d7c2115c",
+  "bytes": 2862872
+ },
+ {
+  "bundle": "sia8c-sparse-contrast-2026-11-30",
+  "seal": "OMEGA-000001037",
+  "file": "files/sia8c-sparse-contrast-2026-11-30/SIA8C_ROWS.json",
+  "sha256": "693f2a25a13fc767728a85064c33ac8137520e022750c389699422a13937ac5d",
+  "bytes": 1337444
+ },
+ {
+  "bundle": "sia8f-stopped-multifactor-2026-11-30",
+  "seal": "OMEGA-000001038",
+  "file": "files/sia8f-stopped-multifactor-2026-11-30/SIA8F_ROWS.json",
+  "sha256": "0539cd6ecc964c07bee30ac3ec4c568b9f2aab4abd1b354660275423a0d86b35",
+  "bytes": 1146624
+ },
+ {
+  "bundle": "sia9c-rotating-contrast-2026-11-30",
+  "seal": "OMEGA-000001059",
+  "file": "files/sia9c-rotating-contrast-2026-11-30/SIA9C_ROWS.json",
+  "sha256": "38048161371e3115116804d2c1db3664d0a8914df58a968c2df97e167d7d50e8",
+  "bytes": 1057979
+ }
+]
